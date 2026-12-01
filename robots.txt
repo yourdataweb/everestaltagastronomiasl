@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://everestaltagastronomiasl.vilanovailageltru.info/sitemap.xml
