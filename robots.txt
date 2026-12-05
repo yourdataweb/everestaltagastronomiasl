@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://everestaltagastronomiasl.vilanovailageltru.info/sitemap.xml
+Sitemap: https://everest-alta-gastronomia-sl.vilanovailageltru.info/sitemap.xml

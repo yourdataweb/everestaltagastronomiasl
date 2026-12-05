@@ -1,10 +1,10 @@
 # EVEREST ALTA GASTRONOMIA SL
 
-> Botiga a Av. Terrosa, 6, NAVE 11, Vilanova i la Geltrú. EVEREST ALTA GASTRONOMIA SL, amb atenció directa i telèfon de contacte.
+> Botiga a Av. Terrosa, 6, NAVE 11, , Vilanova i la Geltrú. EVEREST ALTA GASTRONOMIA SL, amb atenció directa i telèfon de contacte.
 
 Botiga · Vilanova i la Geltrú.
 
-EVEREST ALTA GASTRONOMIA SL és botiga a Av. Terrosa, 6, NAVE 11, a Vilanova i la Geltrú.
+EVEREST ALTA GASTRONOMIA SL és botiga a Av. Terrosa, 6, NAVE 11, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://everestaltagastronomiasl.vilanovailageltru.info/) — default
-- [Español](https://everestaltagastronomiasl.vilanovailageltru.info/es/)
-- [English](https://everestaltagastronomiasl.vilanovailageltru.info/en/)
+- [Català](https://everest-alta-gastronomia-sl.vilanovailageltru.info/) — default
+- [Español](https://everest-alta-gastronomia-sl.vilanovailageltru.info/es/)
+- [English](https://everest-alta-gastronomia-sl.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://everestaltagastronomiasl.vilanovailageltru.info
-- Sitemap: https://everestaltagastronomiasl.vilanovailageltru.info/sitemap.xml
+- Home: https://everest-alta-gastronomia-sl.vilanovailageltru.info
+- Sitemap: https://everest-alta-gastronomia-sl.vilanovailageltru.info/sitemap.xml
